@@ -1,77 +1,101 @@
-# <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">  Hi, I am *Ali Hamza* ...
+<div align="center">
 
-- 👨🏻‍💻 I am a Full Stack developer working on Web Development for more than 2 Year.
-- 👨🏻‍💻 I am also a Backend developer working on Development of deno/oak and deno/Epic-Oridune for more than 1 Year.
-- 💡 I like to explore new technologies, develop software solutions and love to work on NodeJs and ReactJS development.
-- 🎓 I’ve completed my Master in Computer Science from the University of Southern Punjab, Multan.
-- 🌱 I'm on track to become a Full Stack Developer. Currently learning Full Stack Development.
-- ✍🏻 In my free time, I read about what's new in market and watch Cricket.
-- 💬 Feel free to reach out to me for any type of Web Development work.
-- 📨 You can shoot me an email at akhamza386@gmail.com! I'll try to respond as soon as I can.
-- Experienced MERN Stack Developer with a strong front-end focus, specializing in React (TypeScript), Tailwind CSS, and Capacitor.js for building modern, responsive, and cross-platform applications. Proven ability to architect and develop high-performance web and mobile solutions with clean, scalable code. Adept at integrating robust back-end APIs with intuitive front-end interfaces, ensuring seamless user experiences across devices. Passionate about performance optimization, design consistency, and delivering pixel-perfect interfaces that align with business goals. Skilled in collaborating within agile teams, solving complex problems, and shipping production-ready features efficiently.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,50:2b1608,100:f97316&height=220&section=header&text=Ali%20Hamza&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Next.js%20%C2%B7%20React%20%C2%B7%20Node.js%20%C2%B7%20MongoDB&descAlignY=58&descSize=18" width="100%" alt="Ali Hamza — Full Stack Developer" />
+
+### Animated Websites · SaaS MVPs · Checkout Fixes · Founder, ToolMany
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Ali%20Dev%20Zone-f97316?style=for-the-badge&logo=vercel&logoColor=white)](https://alidevzone.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-hamza-863330389/)
+[![YouTube](https://img.shields.io/badge/YouTube-Ali%20Dev%20Zone-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@alidevzonehq)
+[![ToolMany](https://img.shields.io/badge/ToolMany-Live%20Product-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://toolmany.com)
+
+</div>
+
+---
+
+## 👋 About Me
+
+I build **fast, animated web products** that help businesses sell and operate better.
+
+I'm a full-stack developer from **Multan, Pakistan**, working remotely worldwide with **React, Next.js, TypeScript, Node.js and MongoDB**, plus **Ionic/Capacitor** for mobile apps. I build animated Next.js websites, SaaS dashboards and MVPs, e-commerce stores and SEO-focused tool websites — and I fix the checkout, PayPal/Stripe and WordPress problems that quietly cost stores sales.
+
+- 🚀 Founder of **[ToolMany](https://toolmany.com)** — free browser-based PDF, image and career tools
+- 🎬 Creator of **[Ali Dev Zone](https://www.youtube.com/@alidevzonehq)** — building animated websites from zero to 3D
+- 🛠️ Services: Full Stack MVP Development · Animated Next.js Websites · SaaS/Dashboards · Ionic Mobile Apps · E-commerce & Checkout Fixes · WordPress Fixes · SEO Tool Websites
+- 📊 Also: Real Estate Lead List Building & CRM Data Cleanup, eBay/Amazon store operations
+- 🎓 BSCS (almost complete), University of Southern Punjab, Multan
+- 🌍 Open to freelance projects and remote roles worldwide
+
+---
+
+## 🔥 Featured Work
+
+| Project | What it is | Live |
+|---|---|---|
+| **ToolMany** | My own product — browser-based tools with SEO guides | [toolmany.com](https://toolmany.com) |
+| **Stylica** | Fashion e-commerce platform, MERN + Ionic, Urdu/RTL | [stylica.store](https://stylica.store) |
+| **MediCloud SaaS** | Healthcare portal and clinic dashboard | [app.medicloud.ly](https://app.medicloud.ly) |
+| **DSWReturnRefund** | Return-policy guides with checker tools, SEO prerendering | [dsw-sigma.vercel.app](https://dsw-sigma.vercel.app) |
+| **ReturnPolicyFind** | Return-policy finder with deadline calculator | [return-policy-find.vercel.app](https://return-policy-find.vercel.app) |
+| **ParkSmart** | Smart parking app — live slots, booking, QR check-in *(ongoing)* | In progress |
+
+Full case studies: **[alidevzone.vercel.app/projects](https://alidevzone.vercel.app/projects)**
+
+---
 
 ## ⚡ Tech Stack
 
-Here are a few things I've picked up along my learning journey.
+**Frontend**
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61dafb)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0f172a?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8)
+![Three.js](https://img.shields.io/badge/Three.js-111111?style=for-the-badge&logo=threedotjs&logoColor=white)
 
-![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+**Mobile**
+![Ionic](https://img.shields.io/badge/Ionic-3880ff?style=for-the-badge&logo=ionic&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119eff?style=for-the-badge&logo=capacitor&logoColor=white)
 
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white) 
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows11&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+**Backend & Data**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47a248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black)
 
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
+**E-commerce & Payments**
+![WordPress](https://img.shields.io/badge/WordPress-21759b?style=for-the-badge&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588a?style=for-the-badge&logo=woocommerce&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-96bf48?style=for-the-badge&logo=shopify&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635bff?style=for-the-badge&logo=stripe&logoColor=white)
+![PayPal](https://img.shields.io/badge/PayPal-00457c?style=for-the-badge&logo=paypal&logoColor=white)
 
+**Tools & Hosting**
+![Git](https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646cff?style=for-the-badge&logo=vite&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-1e1e1e?style=for-the-badge&logo=figma&logoColor=white)
 
-![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=Coursera&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
+---
 
+## 📊 GitHub Stats
 
-![Git](https://img.shields.io/badge/git%20-%23F05033.svg?&style=for-the-badge&logo=git&logoColor=white)
-![Github](https://img.shields.io/badge/github%20-%23121011.svg?&style=for-the-badge&logo=github&logoColor=white)
-![BitBucket](https://img.shields.io/badge/bitbucket%20-%230047B3.svg?&style=for-the-badge&logo=bitbucket&logoColor=white) 
-![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
+<div align="center">
 
+<img src="https://github-readme-stats.vercel.app/api?username=Alihamza838&show_icons=true&theme=tokyonight&hide_border=true&bg_color=111111&title_color=f97316&icon_color=f97316&text_color=ffffff" height="170" alt="Ali Hamza GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alihamza838&layout=compact&theme=tokyonight&hide_border=true&bg_color=111111&title_color=f97316&text_color=ffffff" height="170" alt="Top languages" />
 
-![VScode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Prettier](https://img.shields.io/badge/prettier-1A2C34?style=for-the-badge&logo=prettier&logoColor=F7BA3E)
+</div>
 
+---
 
+<div align="center">
 
-## 📊 Ali Hamza GitHub Stats
- 🚀 Passionate Developer | JavaScript • React • Node • Open Source • Deno • Oak • Oridune • Full stack developer....
+### Let's build something that sells 🚀
 
-<br/>
+[![Portfolio](https://img.shields.io/badge/See%20My%20Work-alidevzone.vercel.app-f97316?style=for-the-badge)](https://alidevzone.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/Message%20Me-LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-hamza-863330389/)
 
-<p align="center">
-  <img 
-    src="https://github-readme-stats.vercel.app/api?username=Iam-AliHamza&show_icons=true&theme=tokyonight&hide_border=true" 
-    height="170"
-  />
-  <img 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iam-AliHamza&layout=compact&theme=tokyonight&hide_border=true" 
-    height="170"
-  />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,50:2b1608,100:111111&height=120&section=footer" width="100%" alt="" />
 
-
-
-
-## 📫 Get in touch
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-hamza-863330389/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akhamza386@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923059123496)
-
-❤️ Or just drop some love via [email](mailto:akhamza386@gmail.com)
-
-
-<!-- ![visitors](https://visitor-badge.glitch.me/badge?page_id=hassaantahir/hassaantahir) -->
+</div>
