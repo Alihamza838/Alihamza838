@@ -20,25 +20,25 @@
 
 ---
 
-## 🚀 What I Do
+## <img src="https://skillicons.dev/icons?i=nextjs" width="34" alt="Next.js" /> What I Do
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### 🎨 Animated Websites
+### <img src="https://skillicons.dev/icons?i=threejs" width="30" alt="Three.js" /> Animated Websites
 Next.js landing pages and storefronts with Three.js, WebGL, GSAP and scroll animations that feel premium and load fast.
 
 </td>
 <td width="33%" valign="top">
 
-### 🧩 SaaS MVPs & Dashboards
+### <img src="https://skillicons.dev/icons?i=react" width="30" alt="React" /> SaaS MVPs & Dashboards
 Full-stack web apps with auth, APIs, payments, admin panels and clean architecture — from idea to launch.
 
 </td>
 <td width="33%" valign="top">
 
-### 💳 Checkout Rescue
+### <img src="https://cdn.simpleicons.org/stripe/635BFF" width="30" alt="Stripe" /> Checkout Rescue
 PayPal, Stripe and WooCommerce checkout fixes, WordPress bug/speed/security fixes that recover lost sales.
 
 </td>
@@ -46,19 +46,19 @@ PayPal, Stripe and WooCommerce checkout fixes, WordPress bug/speed/security fixe
 <tr>
 <td width="33%" valign="top">
 
-### 📱 Mobile Apps
+### <img src="https://cdn.simpleicons.org/ionic/3880FF" width="30" alt="Ionic" /> Mobile Apps
 Cross-platform Ionic/Capacitor apps sharing one codebase with your web product.
 
 </td>
 <td width="33%" valign="top">
 
-### 🔎 SEO Tool Websites
+### <img src="https://cdn.simpleicons.org/google/4285F4" width="30" alt="Google" /> SEO Tool Websites
 Browser-based tools with technical SEO, AEO/GEO structure and content that ranks and gets cited.
 
 </td>
 <td width="33%" valign="top">
 
-### 📊 Data & Store Operations
+### <img src="https://cdn.simpleicons.org/shopify/96BF48" width="30" alt="Shopify" /> Data & Store Operations
 Real estate lead-list building, CRM data cleanup, and eBay/Amazon store operations.
 
 </td>
@@ -67,22 +67,22 @@ Real estate lead-list building, CRM data cleanup, and eBay/Amazon store operatio
 
 ---
 
-## 🏆 Achievements & Highlights
+## <img src="https://skillicons.dev/icons?i=github" width="34" alt="GitHub" /> Achievements & Highlights
 
-- 🧰 **Founder of [ToolMany](https://toolmany.com)** — live browser-based PDF, image and career tools with SEO guides, built and maintained end to end
-- 🌐 **Builder of [Toolora](https://toolora.world)** — second live tools platform, updated daily with deep keyword/competitor research
-- 🎬 **Creator of [Ali Dev Zone](https://www.youtube.com/@alidevzonehq)** — publishing *Build Animated Websites: From Zero to 3D*, an 8-episode course building a live portfolio with CSS animation, scroll effects, React/Vite and Three.js
-- 🏥 Shipped **[MediCloud SaaS](https://app.medicloud.ly)** — healthcare portal and clinic dashboard
-- 🛍️ Built **[Stylica](https://stylica.store)** — fashion e-commerce platform with MERN + Ionic and Urdu/RTL support
-- 🔎 Launched two SEO products — **[DSWReturnRefund](https://dsw-sigma.vercel.app)** and **[ReturnPolicyFind](https://return-policy-find.vercel.app)** — return-policy guides with checker/calculator tools
-- 💼 **MERN Stack Developer at Huruf Tech** (Aug 2024 – May 2026) — web and hybrid mobile apps with reusable UI systems
-- 🌍 **Software Developer for Darb Assabil, Libya** (remote) — Node.js + React dashboards, APIs and JWT auth
-- 🛒 **E-commerce specialist since 2022** — Shopify, WooCommerce, eBay and Walmart store operations across Pakistan, USA, UK and Germany
-- 🎓 BSCS (almost complete) + Associate Degree in Computer Science with Honors, University of Southern Punjab, Multan
+- <img src="https://skillicons.dev/icons?i=nextjs" width="24" alt="Next.js" /> **Founder of [ToolMany](https://toolmany.com)** — live browser-based PDF, image and career tools with SEO guides, built and maintained end to end
+- <img src="https://skillicons.dev/icons?i=vercel" width="24" alt="Vercel" /> **Builder of [Toolora](https://toolora.world)** — second live tools platform, updated daily with deep keyword/competitor research
+- <img src="https://cdn.simpleicons.org/youtube/FF0000" width="24" alt="YouTube" /> **Creator of [Ali Dev Zone](https://www.youtube.com/@alidevzonehq)** — publishing *Build Animated Websites: From Zero to 3D*, an 8-episode course building a live portfolio with CSS animation, scroll effects, React/Vite and Three.js
+- <img src="https://skillicons.dev/icons?i=react" width="24" alt="React" /> Shipped **[MediCloud SaaS](https://app.medicloud.ly)** — healthcare portal and clinic dashboard
+- <img src="https://cdn.simpleicons.org/shopify/96BF48" width="24" alt="Shopify" /> Built **[Stylica](https://stylica.store)** — fashion e-commerce platform with MERN + Ionic and Urdu/RTL support
+- <img src="https://cdn.simpleicons.org/google/4285F4" width="24" alt="Google" /> Launched two SEO products — **[DSWReturnRefund](https://dsw-sigma.vercel.app)** and **[ReturnPolicyFind](https://return-policy-find.vercel.app)** — return-policy guides with checker/calculator tools
+- <img src="https://skillicons.dev/icons?i=mongodb" width="24" alt="MongoDB" /> **MERN Stack Developer at Huruf Tech** (Aug 2024 – May 2026) — web and hybrid mobile apps with reusable UI systems
+- <img src="https://skillicons.dev/icons?i=nodejs" width="24" alt="Node.js" /> **Software Developer for Darb Assabil, Libya** (remote) — Node.js + React dashboards, APIs and JWT auth
+- <img src="https://cdn.simpleicons.org/woocommerce/96588A" width="24" alt="WooCommerce" /> **E-commerce specialist since 2022** — Shopify, WooCommerce, eBay and Walmart store operations across Pakistan, USA, UK and Germany
+- <img src="https://skillicons.dev/icons?i=ts" width="24" alt="TypeScript" /> BSCS (almost complete) + Associate Degree in Computer Science with Honors, University of Southern Punjab, Multan
 
 ---
 
-## 🔥 Featured Projects
+## <img src="https://skillicons.dev/icons?i=github" width="34" alt="GitHub" /> Featured Projects
 
 <div align="center">
 
@@ -110,7 +110,7 @@ Real estate lead-list building, CRM data cleanup, and eBay/Amazon store operatio
 
 ---
 
-## ⚡ Tech Arsenal
+## <img src="https://skillicons.dev/icons?i=react" width="34" alt="React" /> Tech Arsenal
 
 <div align="center">
 
@@ -143,7 +143,7 @@ Real estate lead-list building, CRM data cleanup, and eBay/Amazon store operatio
 
 ---
 
-## 📊 GitHub Activity
+## <img src="https://skillicons.dev/icons?i=github" width="34" alt="GitHub" /> GitHub Activity
 
 <div align="center">
 
@@ -158,7 +158,7 @@ Real estate lead-list building, CRM data cleanup, and eBay/Amazon store operatio
 
 ---
 
-## 🎯 2026 Focus
+## <img src="https://skillicons.dev/icons?i=nextjs" width="34" alt="Next.js" /> 2026 Focus
 
 - 🚀 Growing **ToolMany + Toolora** into go-to free tools platforms with daily deep-research updates
 - 🎬 Finishing **Build Animated Websites: From Zero to 3D** and growing Ali Dev Zone
