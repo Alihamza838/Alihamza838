@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,35:1a0f05,70:7c2d12,100:f97316&height=260&section=header&text=ALI%20HAMZA&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20Founder%2C%20ToolMany%20%7C%20Creator%2C%20Ali%20Dev%20Zone&descAlignY=56&descSize=19" width="100%" alt="Ali Hamza" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,35:1a0f05,70:7c2d12,100:f97316&height=260&section=header&text=ALI%20HAMZA&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20Founder%2C%20ToolMany%20%26%20Stylica%20%7C%20SEO%20%26%20Traffic%20Growth%20%7C%20Creator%2C%20Ali%20Dev%20Zone&descAlignY=56&descSize=19" width="100%" alt="Ali Hamza" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=F97316&center=true&vCenter=true&width=900&lines=I+build+animated+Next.js+websites;I+ship+SaaS+MVPs+%26+dashboards;I+fix+broken+checkouts+that+cost+sales;I+build+SEO+tools+people+use+daily" alt="What I build" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=F97316&center=true&vCenter=true&width=900&lines=I+build+animated+Next.js+websites;I+ship+SaaS+MVPs+%26+dashboards;I+fix+broken+checkouts+that+cost+sales;I+grow+traffic+with+SEO%2C+blogging+%26+backlinking;I+set+up+Google+Merchant+Center+stores" alt="What I build" />
 
 <br/>
 
@@ -52,14 +52,14 @@ Cross-platform Ionic/Capacitor apps sharing one codebase with your web product.
 </td>
 <td width="33%" valign="top">
 
-### <img src="https://cdn.simpleicons.org/google/4285F4" width="30" alt="Google" /> SEO Tool Websites
-Browser-based tools with technical SEO, AEO/GEO structure and content that ranks and gets cited.
+### <img src="https://cdn.simpleicons.org/google/4285F4" width="30" alt="Google" /> SEO, Blogging & Backlinking
+Technical SEO, keyword research, human-written blogging, white-hat backlinking and Search Console indexing that grows organic traffic.
 
 </td>
 <td width="33%" valign="top">
 
-### <img src="https://cdn.simpleicons.org/shopify/96BF48" width="30" alt="Shopify" /> Data & Store Operations
-Real estate lead-list building, CRM data cleanup, and eBay/Amazon store operations.
+### <img src="https://cdn.simpleicons.org/shopify/96BF48" width="30" alt="Shopify" /> Google Merchant Center & Stores
+Merchant Center setup and product-feed approval, plus eBay/Amazon/Shopify store operations and CRM data cleanup.
 
 </td>
 </tr>
@@ -69,16 +69,16 @@ Real estate lead-list building, CRM data cleanup, and eBay/Amazon store operatio
 
 ## <img src="https://skillicons.dev/icons?i=github" width="34" alt="GitHub" /> Achievements & Highlights
 
-- <img src="https://skillicons.dev/icons?i=nextjs" width="24" alt="Next.js" /> **Founder of [ToolMany](https://toolmany.com)** — live browser-based PDF, image and career tools with SEO guides, built and maintained end to end
+- <img src="https://skillicons.dev/icons?i=nextjs" width="24" alt="Next.js" /> **Founder of [ToolMany](https://toolmany.com) and [Stylica](https://stylica.store)** — live browser-based PDF, image and career tools with SEO guides, built and maintained end to end
 - <img src="https://skillicons.dev/icons?i=vercel" width="24" alt="Vercel" /> **Builder of [Toolora](https://toolora.world)** — second live tools platform, updated daily with deep keyword/competitor research
 - <img src="https://cdn.simpleicons.org/youtube/FF0000" width="24" alt="YouTube" /> **Creator of [Ali Dev Zone](https://www.youtube.com/@alidevzonehq)** — publishing *Build Animated Websites: From Zero to 3D*, an 8-episode course building a live portfolio with CSS animation, scroll effects, React/Vite and Three.js
 - <img src="https://skillicons.dev/icons?i=react" width="24" alt="React" /> Shipped **[MediCloud SaaS](https://app.medicloud.ly)** — healthcare portal and clinic dashboard
-- <img src="https://cdn.simpleicons.org/shopify/96BF48" width="24" alt="Shopify" /> Built **[Stylica](https://stylica.store)** — fashion e-commerce platform with MERN + Ionic and Urdu/RTL support
+- <img src="https://cdn.simpleicons.org/shopify/96BF48" width="24" alt="Shopify" /> Designed and built **[Stylica](https://stylica.store)** from zero to deployment — fashion e-commerce for Pakistan, Google Merchant Center setup with 56/60 products approved for free Google Shopping listings
 - <img src="https://cdn.simpleicons.org/google/4285F4" width="24" alt="Google" /> Launched two SEO products — **[DSWReturnRefund](https://dsw-sigma.vercel.app)** and **[ReturnPolicyFind](https://return-policy-find.vercel.app)** — return-policy guides with checker/calculator tools
 - <img src="https://skillicons.dev/icons?i=mongodb" width="24" alt="MongoDB" /> **MERN Stack Developer at Huruf Tech** (Aug 2024 – May 2026) — web and hybrid mobile apps with reusable UI systems
 - <img src="https://skillicons.dev/icons?i=nodejs" width="24" alt="Node.js" /> **Software Developer for Darb Assabil, Libya** (remote) — Node.js + React dashboards, APIs and JWT auth
 - <img src="https://cdn.simpleicons.org/woocommerce/96588A" width="24" alt="WooCommerce" /> **E-commerce specialist since 2022** — Shopify, WooCommerce, eBay and Walmart store operations across Pakistan, USA, UK and Germany
-- <img src="https://skillicons.dev/icons?i=ts" width="24" alt="TypeScript" /> BSCS (almost complete) + Associate Degree in Computer Science with Honors, University of Southern Punjab, Multan
+- <img src="https://skillicons.dev/icons?i=ts" width="24" alt="TypeScript" /> BSCS completed + Associate Degree in Computer Science with Honors, University of Southern Punjab, Multan
 
 ---
 
@@ -160,7 +160,7 @@ Real estate lead-list building, CRM data cleanup, and eBay/Amazon store operatio
 
 ## <img src="https://skillicons.dev/icons?i=nextjs" width="34" alt="Next.js" /> 2026 Focus
 
-- 🚀 Growing **ToolMany + Toolora** into go-to free tools platforms with daily deep-research updates
+- 🚀 Growing **ToolMany + Toolora + Stylica** traffic with daily SEO, blogging and white-hat backlinking
 - 🎬 Finishing **Build Animated Websites: From Zero to 3D** and growing Ali Dev Zone
 - 🤝 Taking on select **Next.js MVP, animated website and checkout-fix** projects for UK, USA, Australia and Germany clients
 - 🅿️ Shipping **ParkSmart** from ongoing build to launch
